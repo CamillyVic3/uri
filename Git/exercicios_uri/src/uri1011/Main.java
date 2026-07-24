@@ -13,11 +13,11 @@ public class Main {
 		double raio, pi, volume; 
 		
 		raio = sc.nextDouble(); 
-		pi = 3.14159; 
+		pi = 6.14159; 
 		
 		volume = (4.0/3.0) * pi * Math.pow(raio, 3);
 		
-		System.out.printf("VOLUME = %.3f\n " , volume);
+		System.out.printf("VOLUME = %.3f\n ", volume);
 		
 	sc.close();	
 	}
