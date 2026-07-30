@@ -1,41 +1,34 @@
 package uri1051;
 
-import java.util.Locale;
-import java.util.Scanner;
-
 public class Main {
 	
 	public static void main(String[] args) {
 		
+		//Somar 3 numeros e se a soma for > 10, entao deve mostar no console a palavra maçã
+	    //Somar 3 numeros e se a soma for < 10, entao deve mostar no console a palavra banana
 		
-		Locale.setDefault(Locale.US);
-		Scanner sc = new Scanner(System.in);
+		//Entrada	
+		int a;
+		int b;
+		int c;
 		
-		double salario = sc.nextDouble();
+		int soma;
+		String textoPalavraDaSorte = "Frase da Sorte: "; 
 		
-		double imposto;
-		if (salario <= 2000.0) {
-			imposto = 0.0;
-		}
+		a = 5;
+		b = 4;
+		c = 1;
 		
-		else if (salario <= 3000.0) {
-			imposto = (salario - 2000.0) * 0.08;
-		}
+		//Processamento + saida
+		soma = a + b + c;
 		
-		else if (salario <= 4500.0) {
-			imposto = (salario - 3000.0) * 0.18 + 1000.0 * 0.08;
-		}
-		else {
-			imposto = (salario - 4500.0) * 0.28 + 1500.0 * 0.18 + 1000.0 * 0.08;
-		}
-
-		if (imposto == 0.0) {
-			System.out.println("Isento");
-		}
-		else {
-			System.out.printf("R$ %.2f%n", imposto);
-		}
+		System.out.println("Soma: " + soma);
 		
-	sc.close();	
+		if (soma > 10) {
+		    System.out.println(textoPalavraDaSorte + "Maçã!");
+		} else {
+		    System.out.println(textoPalavraDaSorte + "Banana!");
+		}
+	
 	}
 }
