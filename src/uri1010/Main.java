@@ -10,7 +10,8 @@ public class Main {
 	Locale.setDefault(Locale.US);	
 	Scanner sc = new Scanner(System.in);
 		
-	int cod1, qtd1, cod2, qtd2;
+	int cod1, qtd1, cod2, qtd2;					// o símbolo que aparece é um aviso do eclipse que mostra que eu declaro a variável e guardo um valor nela, mas não uso ela depois.
+											   // ele suger apagar, mas não podemos, porque precisamos da informação contida nela
 	double preco1, preco2, total;
 	
 	cod1 = sc.nextInt();

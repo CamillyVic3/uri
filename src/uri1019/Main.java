@@ -9,7 +9,7 @@ public class Main {
 		Scanner sc = new Scanner(System.in);
 
 		int N, horas, resto, minutos, segundos; 
-
+		
 		N = sc.nextInt();
 		
 		horas = N / 3600;
